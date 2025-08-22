@@ -7,7 +7,7 @@ describe("Header", () => {
 
     const title = screen.getByRole("heading", {
       level: 1,
-      name: "Welcom to my website",
+      name: "Movie selection",
     });
 
     expect(title).toBeInTheDocument();
