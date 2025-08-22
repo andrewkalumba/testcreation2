@@ -13,7 +13,7 @@ describe("MovieDetails component", () => {
     // by name
     expect(screen.getByText(movie.name)).toBeInTheDocument();
     expect(
-      screen.getByText(`${movie.description.substring(0, 100)}...`)
+      screen.getByText(`${movie.description}`)
     ).toBeInTheDocument();
     expect(
       screen.getByText(`Released: ${movie.releaseDate}`)
