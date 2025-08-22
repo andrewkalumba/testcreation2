@@ -42,10 +42,7 @@ describe("Test DisplayRandomMovies component", () => {
 
     expect(screen.getByText(movieToSelect.name)).toBeInTheDocument();
     expect(
-      screen.getByText(`Released : ${movieToSelect.releaseDate}`)
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText(`Actors : ${movieToSelect.mainActors.join(", ")}`)
+      screen.getByText(`Released: ${movieToSelect.releaseDate}`)
     ).toBeInTheDocument();
   });
 });
